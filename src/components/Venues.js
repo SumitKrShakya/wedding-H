@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { MapPin, Flower2, Sun, Hand, Home, Clock } from "lucide-react";
+import { MapPin, Flower2, Hand, Home, Clock } from "lucide-react";
 import { mapsUrlFor, HOME_ADDRESS, HOME_LANDMARK } from "../config";
 import { VARIANT_VENUES, SHOW_HOME_CARD } from "../variant";
 import { SectionHeading, CornerFloral } from "./Ornaments";
@@ -88,9 +88,9 @@ export default function Venues() {
         data-testid="home-celebrations"
       >
         <div className="royal-frame relative rounded-lg bg-champagne overflow-hidden shadow-gold-soft px-5 pt-10 pb-6 sm:px-8 sm:pb-8 text-center">
-          {/* Haldi-to-Mehandi colour strip */}
+          {/* Mehandi colour strip */}
           <span
-            className="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-[#EA580C] via-[#F5B301] to-[#3F7D20]"
+            className="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-[#3F7D20] via-[#C9A227] to-[#3F7D20]"
             aria-hidden="true"
           />
           <CornerFloral className="absolute -top-2 -left-2 w-16 md:w-24 opacity-60" />
@@ -99,7 +99,7 @@ export default function Venues() {
           <span className="relative inline-flex w-14 h-14 rounded-full pattern-maroon border border-gold/60 shadow-glow-gold items-center justify-center text-gold">
             <Home size={22} strokeWidth={1.6} />
           </span>
-          <p className="relative text-[10px] uppercase tracking-[0.3em] text-golddeep mt-5">11 December 2026</p>
+          <p className="relative text-[10px] uppercase tracking-[0.3em] text-golddeep mt-5">12 December 2026</p>
           <h3 className="relative font-display text-2xl md:text-3xl text-maroondark mt-2">Celebrations at Home</h3>
           <a
             href={mapsUrlFor("haldi-mehandi", HOME_ADDRESS)}
@@ -122,9 +122,8 @@ export default function Venues() {
           </a>
           <div className="h-px w-12 bg-golddeep/50 mx-auto mt-5" />
 
-          <div className="relative mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div className="relative mt-6 grid grid-cols-1 max-w-sm mx-auto gap-4">
             {[
-              { name: "Haldi", time: "Afternoon", Icon: Sun, pal: "pal-haldi", note: "Turmeric, laughter & sunshine" },
               { name: "Mehandi", time: "Evening", Icon: Hand, pal: "pal-mehandi", note: "Henna, songs & celebrations" },
             ].map(({ name, time, Icon, pal, note }) => (
               <div
