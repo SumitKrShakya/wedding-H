@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { Heart, ChevronDown } from "lucide-react";
 import { toast } from "sonner";
 import { WHATSAPP_NUMBER } from "../config";
-import { DATE_LABEL } from "../variant";
+import { DATE_LABEL, OCCASION_TEXT } from "../variant";
 import { submitRsvp } from "../api";
 import { SectionHeading } from "./Ornaments";
 
@@ -166,7 +166,7 @@ export default function Rsvp() {
                 or{" "}
                 <a
                   href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-                    `Namaste! RSVP for Tanishk & Aishwarya's reception (${DATE_LABEL}): `
+                    `Namaste! RSVP for Tanishk & Aishwarya's ${OCCASION_TEXT} (${DATE_LABEL}): `
                   )}`}
                   target="_blank"
                   rel="noopener noreferrer"

@@ -1,4 +1,4 @@
-import { DATE_LABEL } from "../variant";
+import { DATE_LABEL, OCCASION_TEXT } from "../variant";
 import { motion } from "framer-motion";
 
 const ease = [0.76, 0, 0.24, 1];
@@ -57,7 +57,7 @@ export default function Cover({ onOpen }) {
           />
 
           <p className="mt-6 text-[10px] md:text-[11px] uppercase tracking-[0.32em] text-cocoa-soft leading-relaxed">
-            You are cordially invited to the reception of
+            You are cordially invited to the {OCCASION_TEXT} of
           </p>
 
           <h1 className="font-script text-maroondark mt-4 leading-[1.05]">

@@ -1,11 +1,11 @@
-import { DATE_LABEL } from "../variant";
+import { DATE_LABEL, OCCASION, OCCASION_TEXT } from "../variant";
 import { motion } from "framer-motion";
 import { Heart, Share2 } from "lucide-react";
 import { toast } from "sonner";
 
 export const INVITE_SHARE = {
-  title: "Tanishk & Aishwarya | Reception Invitation",
-  text: "You are cordially invited to the reception of Tanishk & Aishwarya — " + DATE_LABEL,
+  title: `Tanishk & Aishwarya | ${OCCASION} Invitation`,
+  text: `You are cordially invited to the ${OCCASION_TEXT} of Tanishk & Aishwarya — ${DATE_LABEL}`,
 };
 
 export async function shareInvitation() {

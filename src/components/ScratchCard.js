@@ -1,3 +1,4 @@
+import { MAIN_DATE_LABEL } from "../variant";
 import { useEffect, useRef, useState } from "react";
 import { Sparkles } from "lucide-react";
 import { themeHex } from "../themes";
@@ -183,7 +184,7 @@ export default function ScratchCard() {
         <div className="absolute inset-0 bg-champagne flex flex-col items-center justify-center text-center px-6">
           <p className="text-[10px] uppercase tracking-[0.35em] text-golddeep">Save the Date</p>
           <p className="font-display text-4xl md:text-5xl text-maroondark mt-2" data-testid="scratch-revealed-date">
-            13 December 2026
+            {MAIN_DATE_LABEL}
           </p>
           <p className="font-script text-3xl md:text-4xl text-golddeep mt-2">Tanishk &amp; <span className="script-cap-a">A</span>ishwarya</p>
         </div>

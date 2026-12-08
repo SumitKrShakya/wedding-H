@@ -1,10 +1,9 @@
 import { motion } from "framer-motion";
 import { Heart } from "lucide-react";
 import useCountdown from "../hooks/useCountdown";
-import { COUNTDOWN_TARGET_IST } from "../config";
 import { SectionHeading, Divider } from "./Ornaments";
 import ScratchCard from "./ScratchCard";
-import { VARIANT, hasDate } from "../variant";
+import { VARIANT, hasDate, COUNTDOWN_TARGET } from "../variant";
 
 const WEEKDAYS = ["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"];
 
@@ -67,7 +66,7 @@ function DecemberCalendar() {
 }
 
 function Countdown() {
-  const t = useCountdown(COUNTDOWN_TARGET_IST);
+  const t = useCountdown(COUNTDOWN_TARGET);
 
   if (!t) {
     return (

@@ -1,4 +1,4 @@
-import { DATE_LABEL } from "../variant";
+import { DATE_LABEL, OCCASION } from "../variant";
 import { motion } from "framer-motion";
 import { ChevronDown } from "lucide-react";
 import { Divider, CornerFloral } from "./Ornaments";
@@ -32,7 +32,7 @@ export default function Hero() {
           custom={0}
           className="text-[11px] uppercase tracking-[0.4em] text-golddeep"
         >
-          The Reception of
+          The {OCCASION} of
         </motion.p>
 
         <motion.h1
